@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qianche"
+version = "0.1.0"
+description = "前车：依赖精确版本的已知开源 bug，编辑前拦一次（landmines 轻量化复刻）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "tanbopiao"}]
+keywords = ["mcp", "coding-agent", "known-bugs", "lockfile", "pre-edit"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+qianche = "qianche:main"
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao/qianche"
+
+[tool.setuptools]
+py-modules = ["qianche"]
