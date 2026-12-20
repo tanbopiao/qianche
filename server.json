@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/qianche",
+  "description": "Qianche — known open-source bugs at exact locked versions, block once before editing (replica of landmines, MIT).",
+  "title": "前车 qianche",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/qianche",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "qianche",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/qianche",
+    "source": "github"
+  }
+}

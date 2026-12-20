@@ -1,0 +1,2 @@
+[console_scripts]
+qianche = qianche:main

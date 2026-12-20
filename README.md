@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/qianche -->
 # 前车 qianche
 
 依赖精确版本的已知开源 bug，编辑前拦一次。锁定文件进、已知 bug 出。
