@@ -1,0 +1,13 @@
+# qianche
+
+> 前车 qianche 复刻 devanshranjan10/landmines（MIT）的核心支柱：scan＋编辑前 hook＋MCP 按需查询。
+
+## 产品
+
+- qianche: 依赖精确版本的已知开源 bug 编辑前拦截器：锁定文件进、已知 bug 出，符号命中＋文件佐证才拦、拦一次即放行，支持 stdio MCP。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现
